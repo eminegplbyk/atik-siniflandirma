@@ -4,8 +4,7 @@ Bu proje, bir atık fotoğrafına bakarak atığın türünü (karton, cam, meta
 
 İlk denemede yaklaşık %75 doğruluk elde ettim. Sonuçları sınıf bazında inceleyip zayıf sınıfları belirledim, ardından ince ayar (fine-tuning) ve sınıf ağırlığı ile modeli iyileştirdim. Hiç görmediği test fotoğraflarında **%89 doğruluğa** ulaştı.
 
-<!-- TODO: örnek fotoğraflar görselini ekle -->
-<!-- ![Her sınıftan örnek fotoğraflar](docs/images/ornek_fotograflar.png) -->
+![Her sınıftan örnek fotoğraflar](docs/images/ornek_fotograflar.png)
 
 ## Veri
 
@@ -69,8 +68,7 @@ Tüm fotoğraflar 224x224 boyutuna getirildi ve ImageNet ortalama/standart sapma
 
 Doğrulama (0,88) ve test (0,89) doğrulukları birbirine yakın; model doğrulama setine özel bir uyum geliştirmemiş görünüyor.
 
-<!-- TODO: hata matrisi görselini ekle -->
-<!-- ![Test seti hata matrisi](docs/images/hata_matrisi.png) -->
+![Test seti hata matrisi](docs/images/hata_matrisi.png)
 
 ## Sınırlılıklar
 

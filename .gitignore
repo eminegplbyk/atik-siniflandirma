@@ -1,0 +1,6 @@
+.venv/
+dataset-resized/
+dataset-resized.zip
+.ipynb_checkpoints/
+__MACOSX/
+__pycache__/
